@@ -1,0 +1,9 @@
+QUALICONTROL - ARQUIVOS ADAPTADOS
+
+1. Substitua o index.html pelo arquivo desta pasta.
+2. Mantenha templatemo-622-clearwave.css e style.css sem alterações: ambos foram copiados do CSS enviado.
+3. Use o templatemo-622-clearwave.js desta pasta para manter menu, animações, carrossel e perguntas frequentes.
+4. O timer.html agora é um cronômetro simples para acompanhar o tempo de inspeção.
+5. Mantenha a pasta images original no mesmo nível de index.html. As imagens não foram fornecidas como arquivos, então os caminhos originais foram preservados.
+
+Observação: a página principal é uma apresentação visual do sistema. Cadastro de dados, gravação em banco de dados e autenticação ainda exigem implementação própria. Os números ilustrativos exibidos no painel são exemplos, não dados reais de uma fábrica.

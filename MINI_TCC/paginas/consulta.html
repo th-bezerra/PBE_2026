@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InspecTech - Consulta de Registros</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <div class="consulta-container">
+
+        <div class="logo">
+            <h1>Inspec<span>Tech</span></h1>
+            <p>CONTROLE DE QUALIDADE INDUSTRIAL</p>
+        </div>
+
+        <h2>Consulta de Registros</h2>
+
+        <p>Consulte os registros de inspeção e acompanhamento da qualidade dos processos industriais.</p>
+
+        <div class="pesquisa">
+            <input type="text" placeholder="Pesquisar por lote, produto ou responsável">
+            <button type="button">Pesquisar</button>
+        </div>
+
+        <div class="tabela-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Produto</th>
+                        <th>Lote</th>
+                        <th>Setor</th>
+                        <th>Responsável</th>
+                        <th>Data</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>INS-001</td>
+                        <td>Peça Metálica</td>
+                        <td>LT-2026-001</td>
+                        <td>Produção</td>
+                        <td>João Silva</td>
+                        <td>01/12/2026</td>
+                        <td><span class="status">Aprovado</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>INS-002</td>
+                        <td>Componente Plástico</td>
+                        <td>LT-2026-002</td>
+                        <td>Montagem</td>
+                        <td>Maria Santos</td>
+                        <td>01/12/2026</td>
+                        <td><span class="status pendente">Pendente</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>INS-003</td>
+                        <td>Engrenagem</td>
+                        <td>LT-2026-003</td>
+                        <td>Usinagem</td>
+                        <td>Pedro Costa</td>
+                        <td>02/12/2026</td>
+                        <td><span class="status reprovado">Reprovado</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>INS-004</td>
+                        <td>Chapa de Aço</td>
+                        <td>LT-2026-004</td>
+                        <td>Produção</td>
+                        <td>Ana Oliveira</td>
+                        <td>02/12/2026</td>
+                        <td><span class="status">Aprovado</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="botoes">
+            <a href="../index.html">Voltar ao início</a>
+            <a href="cadastro.html">Novo registro</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios - InspecTech</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <div class="relatorio-container">
+
+        <div class="logo">
+            <h1>Inspec<span>Tech</span></h1>
+            <p>CONTROLE DE QUALIDADE INDUSTRIAL</p>
+        </div>
+
+        <h2>Geração de Relatórios</h2>
+
+        <p class="relatorio-descricao">
+            Consulte e visualize relatórios relacionados ao controle de qualidade industrial.
+        </p>
+
+        <div class="relatorio-form">
+            <h3>Filtros do Relatório</h3>
+
+            <form>
+                <label for="tipo">Tipo de relatório</label>
+                <select id="tipo" name="tipo">
+                    <option value="">Selecione o relatório</option>
+                    <option value="produtos">Relatório de Produtos</option>
+                    <option value="inspecoes">Relatório de Inspeções</option>
+                    <option value="nao-conformidades">Relatório de Não Conformidades</option>
+                </select>
+
+                <label for="data-inicial">Data inicial</label>
+                <input type="date" id="data-inicial" name="data-inicial">
+
+                <label for="data-final">Data final</label>
+                <input type="date" id="data-final" name="data-final">
+
+                <button type="submit">Gerar Relatório</button>
+            </form>
+        </div>
+
+        <div class="relatorio-visualizacao">
+            <h3>Relatórios Disponíveis</h3>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Relatório</th>
+                            <th>Data</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Controle de Produtos</td>
+                            <td>02/12/2026</td>
+                            <td><span class="status">Concluído</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>002</td>
+                            <td>Inspeções de Qualidade</td>
+                            <td>02/12/2026</td>
+                            <td><span class="status">Concluído</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>003</td>
+                            <td>Não Conformidades</td>
+                            <td>02/12/2026</td>
+                            <td><span class="status">Concluído</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="botoes">
+            <a href="../index.html">Voltar ao Início</a>
+            <a href="consulta.html">Consultar Produtos</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

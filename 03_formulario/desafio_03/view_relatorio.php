@@ -10,7 +10,7 @@
 	<h1>Relatório de Compras</h1>
 
 	<h2>Dados do Cliente</h2>
-
+ 
 	    <p><b>Nome:</b> <?= $nome ?></p>
 	    <p><b>Telefone:</b> <?= $telefone ?></p>
 	    <p><b>CPF:</b> <?= $CPF ?></p>

@@ -6,9 +6,9 @@ $email = $_POST['email'];
 $data = $_POST['data'];
 $produto = $_POST['produto'];
 
-$preco = (float) $_POST['preco'];
-$quantidade = (int) $_POST['quantidade'];
-$desconto = (float) $_POST['desconto'];
+$preco = $_POST['preco'];
+$quantidade = $_POST['quantidade'];
+$desconto = $_POST['desconto'];
 
 $pagamento = $_POST['pagamento'];
 $observacoes = $_POST['observacoes'] ?? '';

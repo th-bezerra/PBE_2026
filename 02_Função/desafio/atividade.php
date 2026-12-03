@@ -12,5 +12,5 @@ echo "Total final: R$ " . $pedido["totalFinal"] . "<br>";
 // invocando 
 
 $TotalComFrete = CalculoFrete($pedido['totalFinal']);
-echo "Total com Frete: " . $TotalComFrete;
+echo "Total com Frete: 0" . $TotalComFrete;
 ?>

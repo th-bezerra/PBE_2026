@@ -1,6 +1,6 @@
 <?php 
 
-class pedido{
+class Pedido{
     public $numero;
     public $cliente;
     public $valor;

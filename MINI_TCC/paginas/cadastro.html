@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Cadastro de Registros - InspecTech</title>
+        <link rel="stylesheet" type="text/css" href="../style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+
+        <main class="forms">
+           <img src="inspectech2.png">
+           <h1>Informações do Produto</h1>
+           <form>
+           <br><br>
+           <p>Nome de Produto:</p>
+           <input type="text" placeholder="Nome do Produto">
+           <br><br>
+           <p>Lote do Produto:</p>
+           <input type="text" placeholder="Código do Lote">
+           <br><br>
+           <p>Categoria do Produto:</p>
+           <select>
+                <option value="">Escolha uma Categoria</option>
+                <option value="1">Matéria-prima</option>
+                <option value="2">Insumos</option>
+                <option value="3">Componentes</option>
+                <option value="4">Produtos em processo</option>
+                <option value="5">Produtos acabados</option>
+                <option value="6">Embalagens</option>
+                <option value="7">Outros</option>
+           </select>
+           <br><br>
+           <p>Marca do Produto:</p>
+           <select>
+                <option value="">Escolha uma Marca</option>
+                <option value="1">Bosch</option>
+                <option value="2">3M</option>
+                <option value="3">Siemens</option>
+                <option value="4">Schneider Electric</option>
+                <option value="5">WEG</option>
+                <option value="6">Parker</option>
+                <option value="7">Outros</option>
+           </select>
+           <br><br>
+           <p>Descrição do Produto:</p>
+           <textarea placeholder="Descreva o Produto"></textarea>
+           <br><br><hr><br>
+            <input type="submit" value="Cadastrar Produto">
+            <input type="reset" value="Limpar Formulário">
+            </form>
+        </main>
+    </body>
+</html>

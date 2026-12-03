@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QualiControl | Cronômetro de Inspeção</title>
+  <link rel="stylesheet" href="templatemo-622-clearwave.css">
+  <style>
+    .timer-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 32px; }
+    .timer-card { width: 100%; max-width: 560px; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); padding: 44px; text-align: center; }
+    .timer-label { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 16px; }
+    .timer-title { font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 700; margin-bottom: 12px; }
+    .timer-description { color: var(--text-2); line-height: 1.7; margin-bottom: 30px; }
+    .timer-display { font-size: clamp(3rem, 12vw, 5rem); font-weight: 700; letter-spacing: -.05em; color: var(--accent); font-variant-numeric: tabular-nums; margin: 12px 0 28px; }
+    .timer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .timer-actions button { border-radius: 100px; padding: 12px 24px; font-weight: 600; }
+    .timer-start { background: var(--accent); color: white; }
+    .timer-secondary { border: 1px solid var(--accent-border); color: var(--accent); }
+    .timer-back { display: inline-block; margin-top: 28px; color: var(--text-2); font-size: .9rem; }
+    @media (max-width: 520px) { .timer-card { padding: 30px 20px; } }
+  </style>
+</head>
+<body>
+  <main class="timer-page">
+    <section class="timer-card">
+      <div class="timer-label">InspecTech · Qualidade industrial</div>
+      <h1 class="timer-title">Cronômetro de inspeção</h1>
+      <p class="timer-description">Use este cronômetro para acompanhar o tempo dedicado à inspeção de um produto ou lote.</p>
+      <div class="timer-display" id="timerDisplay" aria-live="off">00:00:00</div>
+      <div class="timer-actions">
+        <button class="timer-start" id="startPause" type="button">Iniciar</button>
+        <button class="timer-secondary" id="resetTimer" type="button">Zerar</button>
+      </div>
+      <a class="timer-back" href="index.html">← Voltar ao sistema</a>
+    </section>
+  </main>
+  <script>
+    const display = document.getElementById('timerDisplay');
+    const startPause = document.getElementById('startPause');
+    const resetTimer = document.getElementById('resetTimer');
+    let elapsed = 0;
+    let startedAt = 0;
+    let interval = null;
+    function formatTime(milliseconds) {
+      const totalSeconds = Math.floor(milliseconds / 1000);
+      const hours = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+      const minutes = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+      const seconds = String(totalSeconds % 60).padStart(2, '0');
+      return `${hours}:${minutes}:${seconds}`;
+    }
+    function render() {
+      const current = interval ? elapsed + (Date.now() - startedAt) : elapsed;
+      display.textContent = formatTime(current);
+    }
+    startPause.addEventListener('click', () => {
+      if (interval) {
+        elapsed += Date.now() - startedAt;
+        clearInterval(interval);
+        interval = null;
+        startPause.textContent = 'Continuar';
+        render();
+      } else {
+        startedAt = Date.now();
+        interval = setInterval(render, 250);
+        startPause.textContent = 'Pausar';
+      }
+    });
+    resetTimer.addEventListener('click', () => {
+      if (interval) clearInterval(interval);
+      interval = null;
+      elapsed = 0;
+      startedAt = 0;
+      startPause.textContent = 'Iniciar';
+      render();
+    });
+  </script>
+</body>
+</html>
